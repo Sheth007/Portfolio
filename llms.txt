@@ -157,7 +157,7 @@ Technology used includes PHP, MySQL, JavaScript, HTML, CSS, and Bootstrap.
 
 - **Role:** Social Media Manager
 - **Location:** Rajkot, Gujarat, India
-- **Dates:** August 2026 – Present
+- **Dates:** August 2026 – November 2026
 - **Work arrangement:** On-site
 
 Responsible for managing social media accounts and digital content, including content strategy, planning, creation, copywriting, branding, scheduling, engagement, and performance analysis.

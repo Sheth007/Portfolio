@@ -1,442 +1,1119 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
   <head>
-    <meta charset="utf-8" />
+    <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-
-    <!-- Primary SEO -->
-    <title>Uday Sheth</title>
-
+    <title>Uday Sheth — Developer and Creator</title>
     <meta
       name="description"
-      content="Uday Sheth is a Laravel Developer, Graphic Designer & Digital Marketer based in Rajkot, Gujarat, India. Building high-performance web applications, browser extensions, and clean digital experiences."
+      content="Uday Sheth, developer and creator. Web apps, browser extensions and automation tools."
     />
-
-    <meta name="author" content="Uday Sheth" />
-    <meta name="robots" content="index, follow" />
-    <meta name="theme-color" content="#0d0d0d" />
-
-    <!-- Canonical -->
-    <link rel="canonical" href="https://udaysheth.netlify.app/" />
-
-    <!-- Favicon -->
-    <link rel="icon" type="image/png" href="/assets/logo/1.png" />
-    <link rel="apple-touch-icon" href="/assets/logo/1.png" />
-
-    <!-- Open Graph -->
-    <meta
-      property="og:title"
-      content="Uday Sheth | Laravel Developer & Designer – Rajkot, India"
-    />
-    <meta
-      property="og:description"
-      content="Uday Sheth is a Laravel Developer, Graphic Designer & Digital Marketer from Rajkot, India. Building high-performance web apps, browser extensions, and digital experiences."
-    />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://udaysheth.netlify.app/" />
-    <meta property="og:site_name" content="Uday Sheth" />
-    <meta
-      property="og:image"
-      content="https://udaysheth.netlify.app/assets/logo/Uday.png"
-    />
-    <meta
-      property="og:image:alt"
-      content="Uday Sheth – Laravel Developer Portfolio"
-    />
-    <meta property="og:locale" content="en_IN" />
-
-    <!-- Twitter / X -->
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:site" content="@UdaySheth_" />
-    <meta name="twitter:creator" content="@UdaySheth_" />
-    <meta
-      name="twitter:title"
-      content="Uday Sheth | Laravel Developer & Designer – Rajkot, India"
-    />
-    <meta
-      name="twitter:description"
-      content="Uday Sheth is a Laravel Developer, Graphic Designer & Digital Marketer from Rajkot, India. Building high-performance web apps and digital experiences."
-    />
-    <meta
-      name="twitter:image"
-      content="https://udaysheth.netlify.app/assets/logo/Uday.png"
-    />
-    <meta
-      name="twitter:image:alt"
-      content="Uday Sheth – Laravel Developer Portfolio"
-    />
-
-    <!-- WebSite Structured Data -->
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "WebSite",
-        "@id": "https://udaysheth.netlify.app/#website",
-        "name": "Uday Sheth",
-        "alternateName": "Uday Sheth Portfolio",
-        "url": "https://udaysheth.netlify.app/",
-        "publisher": {
-          "@id": "https://udaysheth.netlify.app/#person"
-        }
-      }
-    </script>
-
-    <!-- Person / Profile Structured Data -->
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "ProfilePage",
-        "@id": "https://udaysheth.netlify.app/#profile",
-        "mainEntity": {
-          "@type": "Person",
-          "@id": "https://udaysheth.netlify.app/#person",
-          "name": "Uday Sheth",
-          "url": "https://udaysheth.netlify.app/",
-          "jobTitle": "Laravel Developer",
-          "description": "Laravel Developer specializing in PHP, Laravel, browser extensions, automation, Python and full-stack web development.",
-          "image": "https://udaysheth.netlify.app/assets/logo/Uday.png",
-
-          "address": {
-            "@type": "PostalAddress",
-            "addressLocality": "Rajkot",
-            "addressRegion": "Gujarat",
-            "addressCountry": "IN"
+    <link rel="icon" href="assets/logo/1.png" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["Inter", "system-ui", "-apple-system", "sans-serif"],
+              mono: [
+                "JetBrains Mono",
+                "ui-monospace",
+                "SFMono-Regular",
+                "monospace",
+              ],
+            },
+            colors: {
+              canvas: "#0b0e14",
+              surface: "#121620",
+              "surface-hover": "#161b28",
+              border: "#222938",
+              "border-bright": "#344058",
+            },
           },
-
-          "sameAs": [
-            "https://github.com/Sheth007",
-            "https://www.linkedin.com/in/udaysheth/",
-            "https://x.com/UdaySheth_",
-            "https://www.reddit.com/user/Sheth007/"
-          ],
-
-          "knowsAbout": [
-            "Laravel",
-            "PHP",
-            "Python",
-            "JavaScript",
-            "Browser Extensions",
-            "Automation",
-            "SEO",
-            "Cybersecurity"
-          ]
-        }
-      }
+        },
+      };
     </script>
-
-    <!-- CSS -->
-    <link rel="stylesheet" href="/assets/css/colors.css?v=1.2" />
-    <link rel="stylesheet" href="/assets/css/styles.css?v=1.2" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/site.css" />
+    <script>
+      document.documentElement.classList.add("js");
+      let t;
+      try {
+        t = localStorage.getItem("theme");
+      } catch (e) {}
+      if (
+        t ? t === "light" : matchMedia("(prefers-color-scheme: light)").matches
+      )
+        document.documentElement.classList.add("light");
+    </script>
   </head>
-
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-TWL8YL8WMJ"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-  
-    gtag('config', 'G-TWL8YL8WMJ');
-  </script>
-
-  <body class="scheme-daylight">
-    <div class="gradient-background">
-      <div class="grid-overlay"></div>
-    </div>
-
-    <canvas id="bg-canvas" aria-hidden="true"></canvas>
-
-    <!-- header -->
-    <header class="top">
-      <div class="top__left">
-        <a href="./index.html"><span class="top__brand">Uday Sheth</span></a>
-        <img
-          src="./assets/logo/1.png"
-          alt="Uday Sheth Logo"
-          width="auto"
-          height="19"
-          style="
-            width: auto;
-            height: 18.5px;
-            border-radius: 0px;
-            margin-left: 3px;
-          "
-        />
-      </div>
-
-      <nav class="top__right" aria-label="Main navigation">
-        <div class="nav-container" id="navContainer">
-          <div class="links">
-            <a href="./about.html" class="top__link">About</a>
-            <a href="./projects.html" class="top__link">Projects</a>
-            <a href="./experience.html" class="top__link">Experience</a>
-            <a href="./contact.html" class="top__link">Contact</a>
-          </div>
-
-          <div class="top__actions">
+  <body class="flex min-h-screen flex-col antialiased">
+    <canvas
+      id="bg"
+      data-home="1"
+      class="h-full w-full"
+      aria-hidden="true"
+    ></canvas>
+    <header class="glass-nav sticky top-0 z-40">
+      <div
+        class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-4 gap-y-2 px-4 py-3.5 sm:px-6"
+      >
+        <a href="index.html" class="flex items-center gap-2.5"
+          ><svg
+            class="h-6 w-6 text-slate-100 transition-transform duration-200 group-hover:scale-105"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M12 2L3 7l9 5 9-5-9-5z" />
+            <path d="M3 12l9 5 9-5" />
+            <path d="M3 17l9 5 9-5" /></svg
+          ><span class="text-sm font-bold tracking-wider">UDAY SHETH</span></a
+        >
+        <div class="flex flex-wrap items-center gap-4 sm:gap-6">
+          <nav class="flex gap-4 sm:gap-6">
             <a
-              href="./assets/cv/Uday Sheth.pdf"
-              download
-              class="top__cv-btn"
-              aria-label="Download Uday Sheth's CV"
-              >📄 CV</a
+              href="projects.html"
+              class="text-[13.5px] font-medium hover:text-white text-slate-400"
+              >Projects</a
+            ><a
+              href="experience.html"
+              class="text-[13.5px] font-medium hover:text-white text-slate-400"
+              >Experience</a
+            ><a
+              href="about.html"
+              class="text-[13.5px] font-medium hover:text-white text-slate-400"
+              >About</a
+            ><a
+              href="contact.html"
+              class="text-[13.5px] font-medium hover:text-white text-slate-400"
+              >Contact</a
             >
-          </div>
+          </nav>
+          <button
+            id="theme"
+            type="button"
+            class="h-8 w-8 rounded-lg border border-[#2a3345] text-sm"
+          >
+            ☀
+          </button>
         </div>
-
-        <button
-          class="scheme-btn"
-          id="schemeBtn"
-          aria-label="Toggle color scheme"
-        >
-          🌕
-        </button>
-        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
-          ☰
-        </button>
-      </nav>
+      </div>
     </header>
-
-    <!-- Hero -->
-    <section class="hero">
-      <div class="boxed">
-        <span class="eyebrow">
-          Developer · Creator · Problem Solver · Rajkot, India
-        </span>
-
-        <h1 class="overview">
-          Hi, I'm Uday. I build useful things for the web.
-        </h1>
-
-        <p class="hero-description">
-          I build web applications, browser extensions, automation tools, and
-          digital experiences that solve real problems.
-        </p>
-
-        <div class="bio-links" style="margin-top: 16px">
-          <ul>
-            <li><a href="#projects">View my work →</a></li>
-            <li><a href="./contact.html">Get in touch →</a></li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- About teaser -->
-    <section class="bg-alt" id="about">
-      <div class="boxed">
-        <h2 class="section-heading reveal">👋 A bit about me</h2>
-
-        <div class="bio-text" style="max-width: 720px">
-          <p class="reveal">
-            I'm <strong>Uday Sheth</strong>, a developer and creator from
-            Rajkot, India. I enjoy building useful software, experimenting with
-            automation, and creating digital content.
-          </p>
-
-          <p class="reveal">
-            My work sits somewhere between technology and creativity — from web
-            applications and browser extensions to content, design, and digital
-            marketing.
-          </p>
-
-          <div class="bio-links reveal" style="margin-top: 8px">
-            <ul>
-              <li><a href="./about.html">Read the full story →</a></li>
-            </ul>
+    <main class="mx-auto w-full max-w-6xl flex-1 px-4 pb-20 sm:px-6">
+      <section class="grid items-center gap-10 py-14 lg:grid-cols-12 lg:py-20">
+        <div class="rv lg:col-span-5">
+          <div
+            class="mb-5 inline-flex items-center gap-2 rounded-full border border-[#222938] bg-[#121620] px-3.5 py-1.5 text-xs"
+          >
+            <span class="status-dot h-2 w-2 rounded-full bg-emerald-400"></span
+            >Open to remote and on-site opportunities
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Featured Projects -->
-    <section id="projects">
-      <div class="boxed">
-        <h2 class="section-heading reveal">💻 Featured Work</h2>
-
-        <p class="section-intro reveal">
-          A few things I've built, experimented with, and released.
-        </p>
-
-        <div class="proj-grid">
-          <div class="proj-row">
-            <!-- Ghost Clean -->
-            <div class="proj-cell reveal">
-              <h3 class="proj-title">✨ Ghost Clean</h3>
-
-              <div class="proj-meta">
-                <span class="proj-badge published">
-                  Published · Firefox Extension
-                </span>
-              </div>
-
-              <p class="proj-desc-text">
-                A Firefox extension that clears browsing data with a single
-                click — including history, cookies, cache, passwords, downloads,
-                and more.
-              </p>
-
-              <div class="proj-tags">
-                <span class="proj-tag">JavaScript</span>
-                <span class="proj-tag">Extension API</span>
-                <span class="proj-tag">Firefox</span>
-              </div>
-
-              <div class="proj-links-container">
-                <a href="./projects/ghost-clean.html" class="cta-project">
-                  View project →
-                </a>
-              </div>
-            </div>
-
-            <!-- Flutter Recon -->
-            <div class="proj-cell reveal" style="transition-delay: 0.12s">
-              <h3 class="proj-title">🕵 Flutter Recon</h3>
-
-              <div class="proj-meta">
-                <span class="proj-badge published">
-                  Published · Open Source
-                </span>
-              </div>
-
-              <p class="proj-desc-text">
-                A browser extension that detects Flutter websites, identifies
-                the Flutter packages they use, and links directly to their
-                documentation.
-              </p>
-
-              <div class="proj-tags">
-                <span class="proj-tag">JavaScript</span>
-                <span class="proj-tag">Browser API</span>
-              </div>
-
-              <div class="proj-links-container">
-                <a href="./projects/flutter-recon.html" class="cta-project">
-                  View project →
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <div class="proj-row">
-            <!-- Price Scraper -->
-            <div class="proj-cell reveal">
-              <h3 class="proj-title">🔭 E-Commerce Price Scraper</h3>
-
-              <div class="proj-meta">
-                <span class="proj-badge"> Open Source </span>
-              </div>
-
-              <p class="proj-desc-text">
-                A tool for comparing the same product across multiple Indian
-                e-commerce platforms, with GUI, CLI, and web interfaces —
-                without requiring an API key.
-              </p>
-
-              <div class="proj-tags">
-                <span class="proj-tag">Python</span>
-                <span class="proj-tag">Flask</span>
-                <span class="proj-tag">BeautifulSoup</span>
-              </div>
-
-              <div class="proj-links-container">
-                <a href="./projects/price-scraper.html" class="cta-project">
-                  View project →
-                </a>
-              </div>
-            </div>
-
-            <!-- View all -->
-            <div
-              class="proj-cell reveal"
-              style="
-                transition-delay: 0.12s;
-                justify-content: center;
-                align-items: flex-start;
-              "
+          <h1 class="text-5xl font-extrabold tracking-tight">UDAY SHETH</h1>
+          <p class="mt-3 text-xl font-semibold text-slate-200">
+            Developer and creator
+          </p>
+          <p class="mt-5 leading-relaxed text-[#94a3b8]">
+            Hi, I'm Uday. I build web applications, browser extensions and
+            automation tools that solve real problems. I started in design and
+            digital content, then moved deeper into development, and I enjoy
+            both.
+          </p>
+          <div class="mt-7 flex flex-wrap gap-3">
+            <a
+              href="assets/cv/Uday%20Sheth.pdf"
+              download
+              class="inline-flex items-center justify-center rounded-lg px-5 py-2.5 text-sm font-semibold bg-[#f8fafc] text-[#0b0e14] hover:bg-white"
+              >Download CV</a
+            ><a
+              href="projects.html"
+              class="inline-flex items-center justify-center rounded-lg px-5 py-2.5 text-sm font-semibold border border-[#2a3345] bg-[#121620] text-slate-200 hover:border-[#41516e]"
+              >See my projects</a
             >
-              <h3 class="proj-title">More projects</h3>
-
-              <p class="proj-desc-text">
-                Explore more browser extensions, automation tools, experiments,
-                and full-stack projects.
-              </p>
-
-              <div class="proj-links-container">
-                <a href="./projects.html" class="cta-project">
-                  View all projects →
-                </a>
-              </div>
-            </div>
           </div>
         </div>
-      </div>
-    </section>
+        <figure class="rv lg:col-span-7">
+          <svg
+            viewBox="0 0 200 130"
+            role="img"
+            aria-label="Developer working at a desk - collaborative morning and cozy solo night"
+            class="h-auto w-full rounded-xl border border-[#222938] shadow-2xl scene-svg"
+          >
+            <defs>
+              <linearGradient id="wallNight" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#202740" />
+                <stop offset="65%" stop-color="#171c30" />
+                <stop offset="100%" stop-color="#111524" />
+              </linearGradient>
 
-    <!-- Current / Experience teaser -->
-    <section class="bg-alt" id="experience">
-      <div class="boxed">
-        <h2 class="section-heading reveal">⏳ Currently</h2>
+              <linearGradient id="wallDay" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#f7efe1" />
+                <stop offset="70%" stop-color="#efe3cf" />
+                <stop offset="100%" stop-color="#e3d2b8" />
+              </linearGradient>
 
-        <div class="exp-table">
-          <div class="exp-row reveal">
-            <div class="exp-period-col">
-              <p class="exp-period">2026 — Present</p>
-              <p class="exp-city">
-                Rajkot<br />
-                India
-              </p>
-            </div>
+              <linearGradient id="floorNight" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#3e2d36" />
+                <stop offset="100%" stop-color="#1a1218" />
+              </linearGradient>
 
-            <div class="exp-body-col">
-              <span class="exp-company"> Current role </span>
+              <linearGradient id="floorDay" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#cfa97e" />
+                <stop offset="100%" stop-color="#a88058" />
+              </linearGradient>
 
-              <h3 class="exp-role-title">Social Media Manager</h3>
+              <linearGradient id="skyNight" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#070b1f" />
+                <stop offset="60%" stop-color="#131c44" />
+                <stop offset="100%" stop-color="#273366" />
+              </linearGradient>
 
-              <p class="exp-desc">
-                Working across social media strategy, content creation,
-                copywriting, design, scheduling, and digital marketing.
-              </p>
+              <linearGradient id="skyDay" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#69b8f5" />
+                <stop offset="70%" stop-color="#9ad4fc" />
+                <stop offset="100%" stop-color="#cfeaff" />
+              </linearGradient>
 
-              <div class="exp-tags">
-                <span class="exp-tag">Social Media</span>
-                <span class="exp-tag">Content Strategy</span>
-                <span class="exp-tag">Content Creation</span>
-                <span class="exp-tag">Copywriting</span>
-                <span class="exp-tag">Design</span>
-                <span class="exp-tag">Digital Marketing</span>
-              </div>
+              <linearGradient id="deskTop" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#9e6b43" />
+                <stop offset="50%" stop-color="#c28959" />
+                <stop offset="100%" stop-color="#8b5a36" />
+              </linearGradient>
 
-              <div class="bio-links" style="margin-top: 8px">
-                <ul>
-                  <li>
-                    <a href="./experience.html"> See my experience → </a>
-                  </li>
-                </ul>
-              </div>
-            </div>
-          </div>
+              <linearGradient id="screenGlow" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#0d2636" />
+                <stop offset="100%" stop-color="#06121c" />
+              </linearGradient>
+
+              <radialGradient id="lampBeam" cx="50%" cy="0%" r="85%">
+                <stop offset="0%" stop-color="#ffd978" stop-opacity="0.34" />
+                <stop offset="55%" stop-color="#f2b552" stop-opacity="0.11" />
+                <stop offset="100%" stop-color="#f2b552" stop-opacity="0" />
+              </radialGradient>
+
+              <radialGradient id="monitorAura" cx="50%" cy="55%" r="65%">
+                <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22" />
+                <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+              </radialGradient>
+
+              <linearGradient id="glassSheen" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#ffffff" stop-opacity="0.18" />
+                <stop offset="35%" stop-color="#ffffff" stop-opacity="0.04" />
+                <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+              </linearGradient>
+
+              <linearGradient id="hoodieGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#6280eb" />
+                <stop offset="100%" stop-color="#35499c" />
+              </linearGradient>
+
+              <clipPath id="windowClip">
+                <rect x="17" y="15" width="68" height="48" rx="1.5" />
+              </clipPath>
+
+              <clipPath id="screenClip">
+                <rect x="77" y="49" width="50" height="28" rx="1" />
+              </clipPath>
+            </defs>
+
+            <!-- Room wall & floor -->
+            <rect
+              x="0"
+              y="0"
+              width="200"
+              height="104"
+              fill="url(#wallNight)"
+              class="night wall"
+            />
+            <rect
+              x="0"
+              y="0"
+              width="200"
+              height="104"
+              fill="url(#wallDay)"
+              class="day wall"
+            />
+            <rect
+              x="0"
+              y="103"
+              width="200"
+              height="1.5"
+              fill="#0d101d"
+              opacity="0.4"
+            />
+            <rect
+              x="0"
+              y="104"
+              width="200"
+              height="26"
+              fill="url(#floorNight)"
+              class="night floor"
+            />
+            <rect
+              x="0"
+              y="104"
+              width="200"
+              height="26"
+              fill="url(#floorDay)"
+              class="day floor"
+            />
+
+            <!-- Ambient glow behind monitor (night) -->
+            <ellipse
+              cx="102"
+              cy="68"
+              rx="44"
+              ry="26"
+              fill="url(#monitorAura)"
+              class="night"
+            />
+
+            <!-- Window -->
+            <g>
+              <rect
+                x="13"
+                y="11"
+                width="76"
+                height="56"
+                rx="2"
+                fill="#0b0e18"
+                opacity="0.25"
+              />
+              <rect
+                x="14"
+                y="12"
+                width="74"
+                height="54"
+                rx="2"
+                fill="#6f5646"
+              />
+              <rect
+                x="15.5"
+                y="13.5"
+                width="71"
+                height="51"
+                rx="1.5"
+                fill="#9c7e69"
+              />
+
+              <g clip-path="url(#windowClip)">
+                <!-- Sky -->
+                <rect
+                  x="17"
+                  y="15"
+                  width="68"
+                  height="48"
+                  fill="url(#skyNight)"
+                  class="night sky"
+                />
+                <rect
+                  x="17"
+                  y="15"
+                  width="68"
+                  height="48"
+                  fill="url(#skyDay)"
+                  class="day sky"
+                />
+
+                <!-- Night stars & moon -->
+                <g class="night">
+                  <circle cx="24" cy="22" r="0.7" fill="#fff" class="tw" />
+                  <circle cx="38" cy="19" r="0.6" fill="#fff" class="tw t2" />
+                  <circle cx="52" cy="28" r="0.8" fill="#fff" class="tw t3" />
+                  <circle cx="31" cy="36" r="0.6" fill="#fff" class="tw" />
+                  <circle cx="72" cy="39" r="0.7" fill="#fff" class="tw t2" />
+                  <circle cx="60" cy="18" r="0.6" fill="#fff" class="tw t3" />
+                  <circle cx="45" cy="43" r="0.5" fill="#fff" class="tw" />
+                  <circle cx="72" cy="25" r="5" fill="#f6f1cf" />
+                  <circle cx="69.5" cy="23.5" r="4.4" fill="#0d1536" />
+                </g>
+
+                <!-- Day sun & drifting cloud -->
+                <g class="day">
+                  <circle cx="73" cy="25" r="5.5" fill="#ffd34d" />
+                  <g class="cloud">
+                    <rect
+                      x="24"
+                      y="25"
+                      width="15"
+                      height="4.5"
+                      rx="2"
+                      fill="#fff"
+                      opacity="0.92"
+                    />
+                    <circle
+                      cx="29"
+                      cy="24.5"
+                      r="3"
+                      fill="#fff"
+                      opacity="0.92"
+                    />
+                    <circle
+                      cx="34"
+                      cy="25.5"
+                      r="2.3"
+                      fill="#fff"
+                      opacity="0.92"
+                    />
+                  </g>
+                </g>
+
+                <!-- Night skyline -->
+                <g class="night city">
+                  <rect x="17" y="48" width="12" height="15" fill="#1d2447" />
+                  <rect x="29" y="42" width="10" height="21" fill="#232c54" />
+                  <rect x="39" y="52" width="14" height="11" fill="#1b2242" />
+                  <rect x="53" y="45" width="9" height="18" fill="#252f59" />
+                  <rect x="62" y="50" width="13" height="13" fill="#1d2548" />
+                  <rect x="75" y="44" width="10" height="19" fill="#222b52" />
+                  <rect x="19.5" y="51" width="2" height="2" fill="#ffd978" />
+                  <rect x="23.5" y="51" width="2" height="2" fill="#ffe7a3" />
+                  <rect x="31.5" y="45" width="2" height="2" fill="#ffd978" />
+                  <rect x="35.5" y="55" width="2" height="2" fill="#ffd978" />
+                  <rect x="42" y="55" width="2" height="2" fill="#ffd978" />
+                  <rect x="55.5" y="48" width="2" height="2" fill="#ffd978" />
+                  <rect x="64.5" y="53" width="2" height="2" fill="#ffd978" />
+                  <rect x="77.5" y="47" width="2" height="2" fill="#ffd978" />
+                </g>
+
+                <!-- Morning skyline: bright glass offices with tiny people working inside -->
+                <g class="day city">
+                  <!-- Building 1 -->
+                  <rect x="17" y="45" width="14" height="18" fill="#5e7ba3" />
+                  <rect x="18.5" y="47" width="11" height="4" fill="#d9efff" />
+                  <circle cx="21" cy="49.2" r="0.8" fill="#2e4057" />
+                  <rect x="20.2" y="50" width="1.6" height="1" fill="#2e4057" />
+                  <circle cx="26" cy="49.2" r="0.8" fill="#3a526e" />
+                  <rect x="18.5" y="53" width="11" height="4" fill="#c7e6ff" />
+                  <circle cx="23.5" cy="55.2" r="0.8" fill="#2e4057" />
+                  <rect x="22.7" y="56" width="1.6" height="1" fill="#2e4057" />
+                  <rect x="26.5" y="55" width="2" height="1.5" fill="#4f6d8f" />
+
+                  <!-- Building 2 -->
+                  <rect x="32" y="39" width="16" height="24" fill="#4e698f" />
+                  <rect x="34" y="41" width="12" height="4" fill="#e1f2ff" />
+                  <circle cx="37" cy="43.2" r="0.8" fill="#2b3d54" />
+                  <circle cx="42.5" cy="43.2" r="0.8" fill="#4a3b32" />
+                  <rect x="34" y="47" width="12" height="4" fill="#d0eaff" />
+                  <circle cx="39.5" cy="49.2" r="0.8" fill="#2b3d54" />
+                  <rect x="34" y="53" width="12" height="4" fill="#e1f2ff" />
+                  <circle cx="36.5" cy="55.2" r="0.8" fill="#2b3d54" />
+                  <circle cx="43" cy="55.2" r="0.8" fill="#2b3d54" />
+
+                  <!-- Building 3 -->
+                  <rect x="49" y="48" width="15" height="15" fill="#6b89b0" />
+                  <rect x="51" y="50" width="11" height="4" fill="#d9efff" />
+                  <circle cx="54" cy="52.2" r="0.8" fill="#2e4057" />
+                  <circle cx="59" cy="52.2" r="0.8" fill="#3a526e" />
+                  <rect x="51" y="56" width="11" height="4" fill="#e8f5ff" />
+                  <circle cx="56.5" cy="58.2" r="0.8" fill="#2e4057" />
+
+                  <!-- Building 4 -->
+                  <rect x="65" y="42" width="20" height="21" fill="#4a648a" />
+                  <rect x="67" y="44" width="16" height="4" fill="#d9efff" />
+                  <circle cx="70" cy="46.2" r="0.8" fill="#2b3d54" />
+                  <circle cx="75" cy="46.2" r="0.8" fill="#4a3b32" />
+                  <circle cx="80" cy="46.2" r="0.8" fill="#2b3d54" />
+                  <rect x="67" y="50" width="16" height="4" fill="#e8f5ff" />
+                  <circle cx="72" cy="52.2" r="0.8" fill="#2b3d54" />
+                  <circle cx="78" cy="52.2" r="0.8" fill="#2b3d54" />
+                  <rect x="67" y="56" width="16" height="4" fill="#d0eaff" />
+                  <circle cx="75" cy="58.2" r="0.8" fill="#2b3d54" />
+                </g>
+
+                <!-- Mullions & glass reflection -->
+                <rect x="50" y="15" width="2.4" height="48" fill="#5c473a" />
+                <rect
+                  x="17"
+                  y="38"
+                  width="68"
+                  height="1.5"
+                  fill="#5c473a"
+                  opacity="0.6"
+                />
+                <polygon
+                  points="17,15 44,15 24,63 17,63"
+                  fill="url(#glassSheen)"
+                />
+              </g>
+
+              <!-- Window sill -->
+              <rect
+                x="12"
+                y="66"
+                width="78"
+                height="3.5"
+                rx="1"
+                fill="#b3937c"
+              />
+              <rect
+                x="12"
+                y="69.5"
+                width="78"
+                height="1.5"
+                fill="#5a4436"
+                opacity="0.55"
+              />
+            </g>
+
+            <!-- Wall shelf, books, trophy & code frame -->
+            <g>
+              <rect
+                x="130"
+                y="30"
+                width="58"
+                height="3.2"
+                rx="0.8"
+                fill="#b3937c"
+              />
+              <rect
+                x="130"
+                y="33.2"
+                width="58"
+                height="1.5"
+                fill="#0c0f1b"
+                opacity="0.35"
+              />
+              <rect
+                x="133"
+                y="16"
+                width="4.3"
+                height="14"
+                rx="0.5"
+                fill="#e0636f"
+              />
+              <rect
+                x="138"
+                y="19"
+                width="4.3"
+                height="11"
+                rx="0.5"
+                fill="#5aa9e6"
+              />
+              <rect
+                x="143"
+                y="15"
+                width="4.3"
+                height="15"
+                rx="0.5"
+                fill="#7bc47f"
+              />
+              <rect
+                x="148"
+                y="18"
+                width="4.3"
+                height="12"
+                rx="0.5"
+                fill="#f2b552"
+              />
+              <rect
+                x="153"
+                y="17"
+                width="4.3"
+                height="13"
+                rx="0.5"
+                fill="#a78bfa"
+              />
+              <path
+                d="M168 20 H176 V23.5 C176 26 174 27 172 27 C170 27 168 26 168 23.5 Z"
+                fill="#ffd34d"
+              />
+              <rect x="171" y="27" width="2" height="2" fill="#d9a738" />
+              <rect
+                x="169"
+                y="28.5"
+                width="6"
+                height="1.5"
+                rx="0.4"
+                fill="#a87c20"
+              />
+              <rect
+                x="145"
+                y="41"
+                width="32"
+                height="24"
+                rx="1.5"
+                fill="#141824"
+              />
+              <rect
+                x="146.5"
+                y="42.5"
+                width="29"
+                height="21"
+                rx="1"
+                fill="#252e4f"
+                class="night"
+              />
+              <rect
+                x="146.5"
+                y="42.5"
+                width="29"
+                height="21"
+                rx="1"
+                fill="#5e82ab"
+                class="day"
+              />
+              <text
+                x="161"
+                y="56.5"
+                text-anchor="middle"
+                font-family="ui-monospace, monospace"
+                font-size="9.5"
+                font-weight="600"
+                fill="#7dd3fc"
+              >
+                &lt;/&gt;
+              </text>
+            </g>
+
+            <!-- Desk lamp & warm light cone (night) -->
+            <g>
+              <polygon
+                class="night"
+                points="36,72 11,96 66,96 41,72"
+                fill="url(#lampBeam)"
+              />
+              <path
+                d="M36 90 L36 78 L31 73"
+                stroke="#9aa3b8"
+                stroke-width="2.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                fill="none"
+              />
+              <ellipse cx="36" cy="91.5" rx="7.5" ry="1.8" fill="#6f788f" />
+              <path d="M27 72.5 Q36 66.5 45 72.5 Z" fill="#f5be5b" />
+              <ellipse
+                cx="36"
+                cy="72.5"
+                rx="9"
+                ry="1.5"
+                fill="#fff3c4"
+                opacity="0.85"
+              />
+            </g>
+
+            <!-- Desk surface & legs -->
+            <g>
+              <rect
+                x="24"
+                y="97"
+                width="152"
+                height="25"
+                fill="#121522"
+                opacity="0.22"
+              />
+              <rect x="28" y="97" width="4.5" height="25" fill="#6b462f" />
+              <rect x="167.5" y="97" width="4.5" height="25" fill="#5e3d28" />
+              <rect
+                x="22"
+                y="92"
+                width="156"
+                height="4.8"
+                rx="1.2"
+                fill="url(#deskTop)"
+              />
+              <rect x="22" y="96.5" width="156" height="1.8" fill="#4b2f1e" />
+            </g>
+
+            <!-- Monitor (placed BEHIND Bob) -->
+            <g>
+              <rect x="99" y="80" width="6" height="12" fill="#3c4354" />
+              <rect
+                x="91.5"
+                y="90.5"
+                width="21"
+                height="2.2"
+                rx="0.8"
+                fill="#4d556b"
+              />
+              <rect
+                x="74"
+                y="46"
+                width="56"
+                height="34"
+                rx="2.2"
+                fill="#141824"
+              />
+              <rect
+                x="75.2"
+                y="47.2"
+                width="53.6"
+                height="31.6"
+                rx="1.6"
+                fill="#23293a"
+              />
+
+              <g clip-path="url(#screenClip)">
+                <rect
+                  x="77"
+                  y="49"
+                  width="50"
+                  height="28"
+                  fill="url(#screenGlow)"
+                />
+                <rect
+                  x="80"
+                  y="52"
+                  width="18"
+                  height="2"
+                  rx="0.8"
+                  fill="#7dd3fc"
+                  class="code c0"
+                />
+                <rect
+                  x="84"
+                  y="56"
+                  width="28"
+                  height="2"
+                  rx="0.8"
+                  fill="#c4b5fd"
+                  class="code c1"
+                />
+                <rect
+                  x="88"
+                  y="60"
+                  width="20"
+                  height="2"
+                  rx="0.8"
+                  fill="#86efac"
+                  class="code c2"
+                />
+                <rect
+                  x="88"
+                  y="64"
+                  width="32"
+                  height="2"
+                  rx="0.8"
+                  fill="#fcd34d"
+                  class="code c3"
+                />
+                <rect
+                  x="84"
+                  y="68"
+                  width="14"
+                  height="2"
+                  rx="0.8"
+                  fill="#7dd3fc"
+                  class="code c4"
+                />
+                <rect
+                  x="80"
+                  y="72"
+                  width="24"
+                  height="2"
+                  rx="0.8"
+                  fill="#f9a8d4"
+                  class="code c5"
+                />
+                <polygon
+                  points="77,49 104,49 86,77 77,77"
+                  fill="#ffffff"
+                  opacity="0.05"
+                />
+              </g>
+            </g>
+
+            <!-- Hot coffee mug & steam -->
+            <g class="mug-group">
+              <ellipse
+                cx="61"
+                cy="92.2"
+                rx="5.5"
+                ry="1.3"
+                fill="#0d0f17"
+                opacity="0.35"
+              />
+              <path
+                d="M65 86.5 H67.8 C69 86.5 69 90.5 67.8 90.5 H65"
+                stroke="#c9525e"
+                stroke-width="1.6"
+                fill="none"
+              />
+              <rect
+                x="56"
+                y="84"
+                width="9.5"
+                height="8"
+                rx="1.6"
+                fill="#e0636f"
+              />
+              <ellipse cx="60.75" cy="84.3" rx="4.6" ry="1.1" fill="#4a2722" />
+              <path
+                d="M58.5 81.5 Q57.2 79 58.8 76.8"
+                stroke="#fff"
+                stroke-width="1"
+                fill="none"
+                opacity="0.7"
+                class="steam"
+              />
+              <path
+                d="M62.5 80.5 Q64 78 62.2 75.5"
+                stroke="#fff"
+                stroke-width="1"
+                fill="none"
+                opacity="0.6"
+                class="steam s2"
+              />
+            </g>
+
+            <!-- Morning snack plate on desk -->
+            <g class="day">
+              <ellipse cx="136" cy="91.5" rx="8.5" ry="1.8" fill="#f4f6f9" />
+              <ellipse
+                cx="136"
+                cy="91.8"
+                rx="8.5"
+                ry="1.3"
+                fill="#cbd5e1"
+                opacity="0.55"
+              />
+              <circle cx="133.5" cy="89.8" r="2.2" fill="#e6a95c" />
+              <circle cx="138" cy="90" r="2" fill="#d97b48" />
+            </g>
+
+            <!-- Potted plant -->
+            <g>
+              <ellipse
+                cx="160"
+                cy="92.4"
+                rx="7"
+                ry="1.5"
+                fill="#0d0f17"
+                opacity="0.35"
+              />
+              <polygon
+                points="154,83 166,83 164.5,92 155.5,92"
+                fill="#c4704f"
+              />
+              <rect
+                x="153"
+                y="81.8"
+                width="14"
+                height="2"
+                rx="0.7"
+                fill="#d48262"
+              />
+              <g class="sway">
+                <path
+                  d="M160 82 Q159 74 160 67"
+                  stroke="#4f9d69"
+                  stroke-width="2"
+                  fill="none"
+                />
+                <path d="M160 76 L163 75.5 M160 72 L157 73 M160 69 L163 69 M160 67 L158 65" stroke="#4f9d69" stroke-width="1.2" />
+                <ellipse
+                  cx="155"
+                  cy="72"
+                  rx="4.2"
+                  ry="2"
+                  transform="rotate(-24 155 72)"
+                  fill="#62b87c"
+                />
+                <ellipse
+                  cx="165"
+                  cy="68"
+                  rx="4.6"
+                  ry="2.1"
+                  transform="rotate(20 165 68)"
+                  fill="#62b87c"
+                />
+                <ellipse
+                  cx="156"
+                  cy="64"
+                  rx="3.8"
+                  ry="1.8"
+                  transform="rotate(-32 156 64)"
+                  fill="#7bc47f"
+                />
+                <ellipse
+                  cx="165"
+                  cy="76"
+                  rx="4.2"
+                  ry="1.9"
+                  transform="rotate(14 165 76)"
+                  fill="#4f9d69"
+                />
+              </g>
+            </g>
+
+            <!-- MORNING: coworkers watching the screen with Bob -->
+            <g class="day coworkers">
+              <g class="coworker-talk">
+                <rect x="42" y="115" width="4" height="10" fill="#525a70" />
+                <rect
+                  x="36"
+                  y="124"
+                  width="16"
+                  height="2.5"
+                  rx="1"
+                  fill="#464d61"
+                />
+                <g transform="rotate(7 44 116)">
+                  <path
+                    d="M33 116 C33 95 37 91 44 91 C51 91 55 95 55 116 Z"
+                    fill="#3b9e84"
+                  />
+                  <rect x="41" y="87" width="6" height="6" fill="#c98f66" />
+                  <rect
+                    x="37"
+                    y="75"
+                    width="14"
+                    height="14"
+                    rx="6"
+                    fill="#2e2018"
+                  />
+                  <circle cx="51" cy="83" r="1.8" fill="#d9a077" />
+                </g>
+              </g>
+              <g class="coworker-work">
+                <rect x="146" y="115" width="4" height="10" fill="#525a70" />
+                <rect
+                  x="140"
+                  y="124"
+                  width="16"
+                  height="2.5"
+                  rx="1"
+                  fill="#464d61"
+                />
+                <g transform="rotate(-7 148 116)">
+                  <path
+                    d="M137 116 C137 96 141 92 148 92 C155 92 159 96 159 116 Z"
+                    fill="#d4674f"
+                  />
+                  <rect x="145" y="88" width="6" height="6" fill="#b87d57" />
+                  <rect
+                    x="141"
+                    y="76"
+                    width="14"
+                    height="14"
+                    rx="6"
+                    fill="#4f3322"
+                  />
+                  <circle cx="141" cy="84" r="1.8" fill="#c78b63" />
+                </g>
+              </g>
+            </g>
+
+            <!-- Bob (now CLEARLY IN FRONT of the monitor) -->
+            <g class="bob">
+              <!-- Hoodie shoulders & arms -->
+              <path
+                d="M84 96 C84 89 92 87 102 87 C112 87 120 89 120 96 L121 113 L83 113 Z"
+                fill="url(#hoodieGrad)"
+              />
+              <path d="M84 95 L78 103 L85 106 L88 99 Z" fill="#4660c4" />
+              <path d="M120 95 L126 103 L119 106 L116 99 Z" fill="#3b52ad" />
+
+              <!-- Neck & head -->
+              <rect x="98" y="83" width="8" height="6" rx="2" fill="#c78b63" />
+              <rect
+                x="93"
+                y="69"
+                width="18"
+                height="17"
+                rx="6"
+                fill="#3d2519"
+              />
+              <path
+                d="M93 74 C93 69 97 67 102 67 C107 67 111 69 111 74 Z"
+                fill="#4d3021"
+              />
+
+              <!-- Night-only: Headphones & floating music notes -->
+              <g class="night">
+                <path
+                  d="M92 77 C92 66 112 66 112 77"
+                  stroke="#f87171"
+                  stroke-width="2.6"
+                  fill="none"
+                />
+                <rect
+                  x="89.5"
+                  y="73.5"
+                  width="4"
+                  height="9.5"
+                  rx="1.8"
+                  fill="#ef5a5a"
+                />
+                <rect
+                  x="110.5"
+                  y="73.5"
+                  width="4"
+                  height="9.5"
+                  rx="1.8"
+                  fill="#dc4c4c"
+                />
+
+                <!-- Music notes floating smoothly -->
+                <text
+                  x="81"
+                  y="66"
+                  font-size="8"
+                  fill="#7dd3fc"
+                  class="music-note n1"
+                >
+                  ♪
+                </text>
+                <text
+                  x="117"
+                  y="63"
+                  font-size="8"
+                  fill="#f9a8d4"
+                  class="music-note n2"
+                >
+                  ♫
+                </text>
+                <text
+                  x="122"
+                  y="72"
+                  font-size="7"
+                  fill="#fde047"
+                  class="music-note n3"
+                >
+                  ♪
+                </text>
+              </g>
+            </g>
+
+            <!-- Chair (back & base, behind legs/under Bob) -->
+            <g>
+              <rect
+                x="88"
+                y="102"
+                width="28"
+                height="16"
+                rx="4"
+                fill="#272d40"
+              />
+              <rect
+                x="90"
+                y="104"
+                width="24"
+                height="12"
+                rx="3"
+                fill="#323a52"
+                opacity="0.55"
+              />
+              <rect x="100" y="118" width="4.5" height="6" fill="#525a70" />
+              <rect
+                x="90"
+                y="123.5"
+                width="24.5"
+                height="3"
+                rx="1.2"
+                fill="#464d61"
+              />
+            </g>
+          </svg>
+        </figure>
+      </section>
+      <h2 class="rv mb-4 mt-14 text-xl font-bold">What I do</h2>
+      <div class="grid gap-4 md:grid-cols-3">
+        <div class="bento-card rv p-5">
+          <h3 class="font-bold">Web applications</h3>
+          <p class="mt-2 text-sm leading-relaxed text-[#94a3b8]">
+            Full-stack work with Laravel, PHP, MySQL and Flask.
+          </p>
+        </div>
+        <div class="bento-card rv p-5">
+          <h3 class="font-bold">Extensions and automation</h3>
+          <p class="mt-2 text-sm leading-relaxed text-[#94a3b8]">
+            Browser extensions and scripts that remove repetitive work.
+          </p>
+        </div>
+        <div class="bento-card rv p-5">
+          <h3 class="font-bold">Design and digital media</h3>
+          <p class="mt-2 text-sm leading-relaxed text-[#94a3b8]">
+            Social content, graphic design and video editing.
+          </p>
         </div>
       </div>
-    </section>
-
-    <!-- footer -->
-    <footer class="site-footer">
-      <p class="footer-left">© 2026 Uday Sheth · Rajkot, Gujarat, India</p>
-      <p class="footer-right">
-        <a
-          href="https://github.com/Sheth007"
-          target="_blank"
-          rel="noopener noreferrer"
-          >GitHub</a
+      <h2 class="rv mb-4 mt-14 text-xl font-bold">Featured projects</h2>
+      <a
+        href="projects/flutter-recon.html"
+        class="bento-card rv mb-4 block border-sky-900 p-7"
+        ><h3 class="text-2xl font-bold">Flutter Recon</h3>
+        <p class="mt-2 text-sm leading-relaxed text-[#94a3b8] max-w-2xl">
+          A browser extension that spots Flutter web apps, reads their source
+          maps and identifies the packages behind them. Built for developers and
+          security researchers.
+        </p>
+        <p class="mt-4 font-mono text-[11px] text-slate-300">
+          JavaScript, Browser API
+        </p></a
+      >
+      <div class="grid gap-4 md:grid-cols-2">
+        <a href="projects/ghost-clean.html" class="bento-card rv block p-5"
+          ><p class="font-mono text-[11px] text-slate-400">Firefox extension</p>
+          <h3 class="mt-2 font-bold">Ghost Clean</h3>
+          <p class="mt-2 text-sm leading-relaxed text-[#94a3b8]">
+            A Firefox extension that clears browsing data in one click.
+          </p>
+          <p class="mt-4 font-mono text-[11px] text-slate-300">
+            JavaScript, WebExtensions, Firefox
+          </p></a
+        ><a href="projects/price-scraper.html" class="bento-card rv block p-5"
+          ><p class="font-mono text-[11px] text-slate-400">Scraping</p>
+          <h3 class="mt-2 font-bold">E-Commerce Price Scraper</h3>
+          <p class="mt-2 text-sm leading-relaxed text-[#94a3b8]">
+            Compares one product across Indian stores through a GUI, CLI or web
+            app.
+          </p>
+          <p class="mt-4 font-mono text-[11px] text-slate-300">
+            Python, Flask, BeautifulSoup
+          </p></a
         >
-        &nbsp;·&nbsp;
-        <a href="mailto:Shethuday505@gmail.com">Shethuday505@gmail.com</a>
+      </div>
+      <p class="mt-5">
+        <a href="projects.html" class="text-sm text-sky-300 hover:underline"
+          >See all projects</a
+        >
       </p>
+    </main>
+    <footer class="border-t border-[#222938]">
+      <div
+        class="mx-auto flex max-w-6xl flex-wrap justify-between gap-3 px-4 py-6 text-xs text-slate-400 sm:px-6"
+      >
+        <p>© 2026 Uday Sheth · Rajkot, Gujarat, India</p>
+        <div class="flex gap-5">
+          <a
+            href="https://github.com/Sheth007"
+            target="_blank"
+            rel="noopener"
+            class="hover:text-white"
+            >GitHub</a
+          ><a
+            href="https://www.linkedin.com/in/shethuday/"
+            target="_blank"
+            rel="noopener"
+            class="hover:text-white"
+            >LinkedIn</a
+          ><a
+            href="https://x.com/UdaySheth_"
+            target="_blank"
+            rel="noopener"
+            class="hover:text-white"
+            >X</a
+          ><a
+            href="mailto:Shethuday505@gmail.com"
+            target="_blank"
+            rel="noopener"
+            class="hover:text-white"
+            >Email</a
+          >
+        </div>
+      </div>
     </footer>
-
-    <script src="./assets/js/bg.js"></script>
-    <script src="./assets/js/theme.js"></script>
-    <script src="./assets/js/animations.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="assets/site.js"></script>
   </body>
 </html>
